@@ -1,0 +1,12 @@
+/* Alinhamento tipográfico natural de fórmulas KaTeX inline e blocos multi-linha */
+.ag-math-inline {
+  display: inline;
+}
+.ag-math-inline .katex {
+  font-size: 1.05em;
+  line-height: 1.25;
+}
+.ag-multiline-block .katex-display {
+  margin: 0.5rem 0;
+}
+
