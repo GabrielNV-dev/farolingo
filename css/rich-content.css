@@ -1,0 +1,70 @@
+/* Formatação rica para respostas e perguntas com HTML embutido */
+.rich-html-content {
+  line-height: 1.65;
+}
+.rich-html-content ul {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin: 0.35rem 0;
+}
+.rich-html-content ol {
+  list-style-type: decimal;
+  padding-left: 1.25rem;
+  margin: 0.35rem 0;
+}
+.rich-html-content li {
+  margin: 0.15rem 0;
+}
+.rich-html-content p {
+  margin: 0.3rem 0;
+}
+.rich-html-content code {
+  background: rgba(15, 23, 42, 0.08);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.35rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+}
+.rich-html-content pre {
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  margin: 0.5rem 0;
+  font-size: 0.85em;
+}
+.rich-html-content pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+.rich-html-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+  font-size: 0.9em;
+}
+.rich-html-content th,
+.rich-html-content td {
+  border: 1px solid #cbd5e1;
+  padding: 0.4rem 0.65rem;
+  text-align: left;
+}
+.rich-html-content th {
+  background: #f1f5f9;
+  font-weight: 700;
+}
+.rich-html-content blockquote {
+  border-left: 3px solid #6366f1;
+  padding-left: 0.75rem;
+  margin: 0.4rem 0;
+  opacity: 0.9;
+}
+.rich-html-content svg,
+.rich-html-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.6rem;
+}
+
